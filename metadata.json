@@ -1,0 +1,6 @@
+{
+  "name": "Octahedron Orthographic Studio",
+  "description": "Interactive geometric drafting studio rendering synchronized front, top, and side orthographic views of a regular octahedron.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
